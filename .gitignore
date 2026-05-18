@@ -1,0 +1,18 @@
+# Keep CSV data files
+Excel_Data_Files/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Ignore SPSS files (keep only our guides)
+*.sav
+*.spv
+
+# Ignore personal notes
+*.txt
+
+# Ignore temporary files
+~*
+*.~*
